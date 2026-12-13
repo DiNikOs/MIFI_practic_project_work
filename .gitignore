@@ -1,0 +1,11 @@
+# Системные папки
+.ipynb_checkpoints/
+.vscode/
+.venv
+venv
+
+.weights
+weights
+.snow_photos
+snow_photos
+yolov8s-worldv2.pt
